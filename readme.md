@@ -1,5 +1,7 @@
 # Du vent chez moi
 
+### This repository was migrated from GitHub to Codeberg, now at: https://codeberg.org/tvoirand/duventchezmoi.
+
 A tool to automatically alert me in case of strong winds in my town.
 
 Download GFS surface wind speed forecast around a given set of coordinates.
